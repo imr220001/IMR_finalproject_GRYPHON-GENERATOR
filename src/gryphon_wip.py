@@ -11,12 +11,12 @@ def Halves():
     # randomly select on ebird and one cat
     # print as "front half is (bird) back half is (cat)"
 
-def bonuses():
+def bonuses(cat, bird):
     
     mutations = ["albino", "melanistic", "piebald", "polydactyl", 
                  "reversed halves", "teeth", "extra limbs", "missing limbs", 
                  "multiple tails", "two heads", "whiskers", "dwarfism"]
-    half_trait = ["feline", "avian"]
+    half_trait = [cat, bird]
     eye_type = random.choice(half_trait)
     size = random.choice(half_trait)
     tail = random.choice(half_trait)
