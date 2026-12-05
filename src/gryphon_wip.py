@@ -4,12 +4,9 @@ import random
 def Halves():
     
     bird = open('bird.txt', 'r')
-    cat = #ADD LIBRARY HERE
+    cat = open('cat.txt', 'r')
     cat_half = random.choice(cat)
     bird_half = random.choice(bird)
-    # import library list of birds and list of felines
-    # randomly select on ebird and one cat
-    # print as "front half is (bird) back half is (cat)"
 
 def bonuses(cat_half, bird_half):
     
