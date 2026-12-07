@@ -1,10 +1,12 @@
 import random
+import keyboard
 
 def main():
     
     Halves()
     bonuses()
     declare()
+    mutant_toggle()
 
 def Halves():
     """opens and reads list of feliform species and list of bird species
@@ -32,10 +34,15 @@ def declare(bird_half, cat_half, size, tail, ears, eye_type):
 def mutant_toggle():
     """assorted possible mutations that can be optionally rolled for
     list of mutations and toggle option"""
-    mutations = ["albino", "melanistic", "piebald", "polydactyl", "leucistic", "xanthochroism", "diluted", "syndactyly", 
+    mutations = ["albino", "melanistic", "piebald", "polydactyly", "leucistic", "xanthochroism", "diluted", "syndactyly", 
                      "reversed halves", "teeth", "extra limbs", "missing limbs", "erythrism", "bobtail", "tailless", "bald",
                      "multiple tails", "two heads", "whiskers", "dwarfism", "heterochromia", "bilateral gyandromorph"]
-    
+    print("Press the space bar to generate a random extra mutation!")
+    while True:
+        if keyboard.read_key() == "space":
+            mutant = random.choice(mutations)
+            print(f"Your gryphon has the bonus trait of being/having {mutant}!")
+
     
 if __name__ == "__main__":
     main()
