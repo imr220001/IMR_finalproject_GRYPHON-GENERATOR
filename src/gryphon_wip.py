@@ -15,6 +15,8 @@ def Halves():
     cat = open('cat.txt', 'r')
     cat_half = random.choice(cat)
     bird_half = random.choice(bird)
+    bird.close()
+    cat.close()
 
 def bonuses(cat_half, bird_half):
     """collection of bonus features
