@@ -24,21 +24,21 @@ babbler
 bananaquit
 barbet
 barbthroat
-bare-eye
+bare eye
 bateleur
 batis
 baza
-bee-eater
+bee eater
 bellbird
 bernieria
 berrypecker
 besra
-bird-of-paradise
+bird of paradise
 bittern
 blackbird
 blackcap
 blackeye
-bleeding-heart
+bleeding heart
 blossomcrown
 bluebill
 bluebird
@@ -64,7 +64,7 @@ bulbul
 bullfinch
 bunting
 bushchat
-bush-hen
+bush hen
 bushshrike
 bushtit
 bustard
@@ -90,12 +90,12 @@ chicken
 chiffchaff
 chlorophonia
 chough
-chuck-will's-widow
+chuck wills widow
 cicadabird
 cinclodes
 cisticola
 cochoa
-cock-of-the-rock
+cock of the rock
 comet
 condor
 conebill
@@ -108,7 +108,7 @@ coua
 coucal
 courser
 cowbird
-crab-plover
+crab plover
 crake
 crane
 creeper
@@ -116,8 +116,8 @@ crombec
 crossbill
 crow
 cuckoo
-cuckoo-dove
-cuckoo-hawk
+cuckoo dove
+cuckoo hawk
 cuckooshrike
 curassow
 curlew
@@ -136,17 +136,17 @@ duck
 dunlin
 dunnock
 eagle
-eagle-owl
+eagle owl
 egret
 eider
 elaenia
-‘elepaio
+elepaio
 emerald
 emu
 eremomela
 euphonia
 fairy
-fairy-bluebird
+fairy bluebird
 fairywren
 falcon
 falconet
@@ -159,7 +159,7 @@ finfoot
 fireback
 firecrown
 firefinch
-firewood-gatherer
+firewood gatherer
 fiscal
 flameback
 flamingo
@@ -168,7 +168,7 @@ florican
 flowerpecker
 flufftail
 flycatcher
-foliage-gleaner
+foliage gleaner
 forktail
 francolin
 friarbird
@@ -186,7 +186,7 @@ gerygone
 gnatcatcher
 gnateater
 gnatwren
-go-away-bird
+go away bird
 godwit
 goldcrest
 goldeneye
@@ -212,11 +212,11 @@ gull
 hamerkop
 hardhead
 harrier
-harrier-hawk
+harrier hawk
 hawfinch
 hawk
-hawk-eagle
-hawk-owl
+hawk eagle
+hawk owl
 helmetcrest
 helmetshrike
 hermit
@@ -229,7 +229,7 @@ honeycreeper
 honeyeater
 honeyguide
 hoopoe
-hoopoe-lark
+hoopoe lark
 hornbill
 hornero
 hummingbird
@@ -262,7 +262,7 @@ kittiwake
 kiwi
 knot
 koel
-kōkako
+kokako
 kookaburra
 korhaan
 lancebill
@@ -279,8 +279,8 @@ longspur
 loon
 lyrebird
 magpie
-magpie-lark
-magpie-robin
+magpie lark
+magpie robin
 maleo
 malkoha
 mallard
@@ -301,7 +301,7 @@ minla
 mistletoebird
 mockingbird
 monal
-monal-partridge
+monal partridge
 monarch
 monjita
 monklet
@@ -338,7 +338,7 @@ ovenbird
 owl
 oxpecker
 oystercatcher
-painted-snipe
+painted snipe
 palmchat
 pardalote
 parrotbill
@@ -346,7 +346,7 @@ parrotfinch
 partridge
 parula
 pauraque
-peacock-pheasant
+peacock pheasant
 peafowl
 pelican
 penguin
@@ -367,8 +367,8 @@ pilotbird
 pintail
 pipit
 pitta
-plains-wanderer
-plantain-eater
+plains wanderer
+plantain eater
 plantcutter
 plover
 plovercrest
@@ -385,9 +385,9 @@ puffin
 puffleg
 pytilia
 quail
-quail-dove
-quail-plover
-quail-thrush
+quail dove
+quail plover
+quail thrush
 quelea
 quetzal
 rail
@@ -443,8 +443,8 @@ shoebill
 shortwing
 shoveler
 shrike
-shrike-thrush
-shrike-tit
+shrike thrush
+shrike tit
 sibia
 sicklebill
 silktail
@@ -478,14 +478,14 @@ stilt
 stint
 stitchbird
 stonechat
-stone-curlew
+stone curlew
 stork
 streamertail
 sugarbird
 sunangel
 sunbeam
 sunbird
-sunbird-asity
+sunbird asity
 sunbittern
 sungem
 sungrebe
@@ -497,14 +497,14 @@ swift
 swiftlet
 sylph
 tailorbird
-takahē
+takahe
 tanager
 tapaculo
 tattler
 tchagra
 teal
 tern
-thick-knee
+thick knee
 thornbill
 thorntail
 thrasher
@@ -514,7 +514,7 @@ tinkerbird
 tit
 titmouse
 tody
-tody-flycatcher
+tody flycatcher
 topaz
 toucan
 toucanet
@@ -551,7 +551,7 @@ watercock
 waterhen
 waterthrush
 wattlebird
-wattle-eye
+wattle eye
 waxbill
 waxwing
 weaver
@@ -560,9 +560,9 @@ weka
 wheatear
 whimbrel
 whipbird
-whip-poor-will
+whip poor will
 whistler
-white-eye
+white eye
 whiteface
 whitethroat
 whitetip
