@@ -3,21 +3,29 @@ import keyboard
 
 def main():
     
-    cathalf = find_halves("cat.txt")
     birdhalf = find_halves("bird.txt")
-
-
-
-def find_halves():
-    """opens and reads list of feliform species and list of bird species"""
-    bird = open("bird.txt", 'r', errors="ignore")
-    bird = bird.read()
-    cat = open("cat.txt", 'r')
-    cat = cat.read()
+    bird_half = pick_halves(birdhalf)
+    cathalf = find_halves("cat.txt")
+    cat_half = pick_halves(cathalf)
+    print(f"Your gryphon has the front half of a {bird_half} and the back half of a {cat_half}!")
+    print("~~~~~~~~~~~~~~~~~~~~~~~~~~")
     
-def pick_halves(cathalf, birdhalf):
-    cat_half = random.choice(cathalf)
-    bird_half = random.choice(birdhalf)        
+
+
+
+def find_halves(filename):
+    """opens and reads list of feliform species and list of bird species"""
+    # bird = open("bird.txt", 'r', errors="ignore")
+    # bird = bird.read()
+    # cat = open("cat.txt", 'r')
+    # cat = cat.read()
+    with open(filename, 'r') as file:
+        halves = [line.strip() for line in file if line.strip()]
+    return halves
+
+    
+def pick_halves(halves):
+    return random.choice(halves)        
 
 def bonuses(cat_half, bird_half):
     """collection of bonus features
@@ -29,10 +37,10 @@ def bonuses(cat_half, bird_half):
     tail = random.choice(cat_half, bird_half)
     ears = random.choice(cat_half, bird_half)
 
-def declare(bird_half, cat_half, size, tail, ears, eyes):
+def declare(size, tail, ears, eyes):
     """formats and prints the results into the terminal
     as a series of f strings"""
-    print(f"Your gryphon has the front half of a {bird_half} and the back half of a {cat_half}!")
+    
     print(f"Its eyes are from the {eyes} half, with a {tail}'s tail, and {ears} ears.")
     print(f"it's the size of a {size}!")
 
