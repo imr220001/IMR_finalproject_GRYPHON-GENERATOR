@@ -12,6 +12,7 @@ def main():
     print(f"Its eyes are from the {random.choice([cat_half, bird_half])} half, with a {random.choice([cat_half, bird_half])}'s tail.")
     print(f"it has {random.choice([cat_half, bird_half])} ears.")
     print(f"it's the size of a {random.choice([cat_half, bird_half])}!")
+    print("~~~~~~~~~~~~~~~~~~~~~~~~~~")
 
     mutant_toggle()
     
@@ -19,10 +20,7 @@ def main():
 
 def find_halves(filename):
     """opens and reads list of feliform species and list of bird species"""
-    # bird = open("bird.txt", 'r', errors="ignore")
-    # bird = bird.read()
-    # cat = open("cat.txt", 'r')
-    # cat = cat.read()
+   
     with open(filename, 'r') as file:
         halves = [line.strip() for line in file if line.strip()]
     return halves
