@@ -4,7 +4,7 @@
 Demo Video: [# IMR_finalproj_wip](https://utdallas.box.com/s/fxc08es9d253k2hkzjjcfc835x826ge1)
 
 ## GitHub Repository
-GitHub Repo: [<URL>](https://github.com/imr220001/IMR_finalproject_GRYPHON-GENERATOR.git)
+GitHub Repo: [GITHUB](https://github.com/imr220001/IMR_finalproject_GRYPHON-GENERATOR.git)
 
 ## Description
 GRYPHON GENERATOR creates fun animal hybrids (and bonus mutations) as an art prompt tool for myself. The idea of mixing a cat and a bird is fun and interesting, but seeing the same bland lion/eagle mix every time gets boring, so I created this program to explore some variety. There's plenty of underappreciated feliform species out there (they even discovered a new one for the first time in a century earlier this year! Shoutout to the Tilcayo!), and even more insane biodiversity among avian species. Seriously, there are SO many interesting shapes and colors in the bird family. 
