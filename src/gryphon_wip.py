@@ -44,8 +44,8 @@ def mutant_toggle():
         if keyboard.read_key() == "space":
             mutant = random.choice(mutations)
             print(f"Your gryphon has the following bonus trait: {mutant}!")
-        if keyboard.read_key() == "esc":
-            sys.exit(0)
+        elif keyboard.read_key() == "esc":
+            return False
 
     
 if __name__ == "__main__":
